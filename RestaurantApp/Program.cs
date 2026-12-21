@@ -22,8 +22,16 @@ namespace RestaurantApp
 
             foreach (var item in restaurants)  
             {
-                Console.WriteLine($"{item.Name} Type:{item.Type} -- {item.Rate}");
+                Console.WriteLine($"{item.Name} Type {item.Type.Trim()} -- {item.Rate}");
+
             }
+            int toatalrestaurants = restaurants.Count;
+            double averageRate = restaurants.Average(r => r.Rate);
+
+            Console.WriteLine(new string('-', 40));
+            Console.WriteLine($"Count:{toatalrestaurants} restaurant ");
+            Console.WriteLine($"AVG: ");
+            Console.WriteLine(new string('-', 40));
         }
     }
     public class Restaurant
