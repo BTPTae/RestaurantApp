@@ -33,7 +33,7 @@ namespace RestaurantApp
             Console.WriteLine(new string('-', 40));
             Console.WriteLine($"Count:{toatalrestaurants} restaurant ");
             Console.WriteLine($"AVG: ");
-            Console.WriteLine(new string('-', 40))
+            Console.WriteLine(new string('-', 40));
         }
     }
     public class Restaurant
